@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Main {
+public class main {
     private static boolean isValidInt(String s) {
         if (s == null || s.isEmpty()) {
             return false;
